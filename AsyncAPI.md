@@ -13,3 +13,7 @@ Events connect microservices. The events allow us to decouple functions in space
  ### Simple AsyncAPI
 * 
 </details>
+
+## References
+
+[Other ways to use Asyncapi documents](https://community.ibm.com/community/user/integration/blogs/dale-lane1/2021/04/19/other-ways-to-use-asyncapi-documents)
