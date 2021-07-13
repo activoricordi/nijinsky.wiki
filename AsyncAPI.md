@@ -9,7 +9,7 @@ Events connect microservices. The events allow us to decouple functions in space
 ## AsyncAPI examples
 
 <details>
-  <summary>Asana</summary>
+  <summary>Basic</summary>
  ### Simple AsyncAPI
 * 
 </details>
