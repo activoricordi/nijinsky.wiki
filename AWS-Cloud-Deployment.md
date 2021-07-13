@@ -1,4 +1,4 @@
-This wiki page explain how to setup Nijinky at Amazon Web Service Cloud. 
+This wiki page explain how to setup **Nijinky** Platform at Amazon Web Service Cloud. 
 
 The first step is to have an AWS Account and an AWS Access credentials
 
