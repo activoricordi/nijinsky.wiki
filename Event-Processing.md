@@ -12,3 +12,5 @@ The event processing allows to convert data (serialize and deserialize) or trans
 ### Node-Red
 
 Use Node-Red as low-code engineering tool. Use **AsyncAPI** plugin for [Node-Red](https://nodered.org/) for rapidly generating and configuring prototypes from those templates.
+
+* [npm install node-red-contrib-azure-event-hub](https://flows.nodered.org/node/node-red-contrib-azure-event-hub)
