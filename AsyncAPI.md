@@ -6,12 +6,19 @@ It explains how to create an **AsyncAPI** specifications together with **Cloudev
 
 Events connect microservices. The events allow us to decouple functions in space and time and make cloud-native applications more resilient and elastic. In an event driven architecture, there is not direct communication through the applications; therefore, there is not a client/server paradigm. Each application component publishes and consumes
 
+## AsyncAPI Sections
+
+
+
 ## AsyncAPI examples
 
 <details>
   <summary>Basic</summary>
+
  ### Simple AsyncAPI
-* 
+
+* https://gist.github.com/dalelane/bc8e0b07b17b02fff12e1c46c0213ed5
+* https://www.youtube.com/watch?v=Ni5tCY9r0TY&t=4s
 </details>
 
 <details>
@@ -28,3 +35,4 @@ Events connect microservices. The events allow us to decouple functions in space
 
 * [Other ways to use Asyncapi documents](https://community.ibm.com/community/user/integration/blogs/dale-lane1/2021/04/19/other-ways-to-use-asyncapi-documents)
 * [Simulating cloudevents asyncapi and microcks](https://developers.redhat.com/articles/2021/06/02/simulating-cloudevents-asyncapi-and-microcks)
+* [Describing Kafka with AsyncAPI](https://dalelane.co.uk/blog/?p=4219)
