@@ -14,6 +14,17 @@ Events connect microservices. The events allow us to decouple functions in space
 * 
 </details>
 
+<details>
+  <summary>Tools</summary>
+
+### AsyncAPI Tools 
+* [AsyncAPI diff](https://github.com/asyncapi/diff) is a library that compares two AsyncAPI Documents and provides information about the differences by pointing out explicitly information like breaking changes.
+* [AsyncAPI optimizer](https://github.com/asyncapi/optimizer/)
+* [AsyncAPI Simulation](https://github.com/asyncapi/fluffy-robot)
+* [AsyncAPI CLI](https://github.com/asyncapi/cli)
+</details>
+
 ## References
 
-[Other ways to use Asyncapi documents](https://community.ibm.com/community/user/integration/blogs/dale-lane1/2021/04/19/other-ways-to-use-asyncapi-documents)
+* [Other ways to use Asyncapi documents](https://community.ibm.com/community/user/integration/blogs/dale-lane1/2021/04/19/other-ways-to-use-asyncapi-documents)
+* [Simulating cloudevents asyncapi and microcks](https://developers.redhat.com/articles/2021/06/02/simulating-cloudevents-asyncapi-and-microcks)
