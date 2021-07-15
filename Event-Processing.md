@@ -16,8 +16,7 @@ Use Node-Red as low-code engineering tool. Use **AsyncAPI** plugin for [Node-Red
 `npm install node-red-contrib-plugin-asyncapi node-red-contrib-azure-event-hub`
 
 * [npm install node-red-contrib-azure-event-hub](https://flows.nodered.org/node/node-red-contrib-azure-event-hub)
-* [npm install node-red-contrib-plugin-asyncapi](https://github.com/dalelane/
-node-red-contrib-plugin-asyncapi)
+* [npm install node-red-contrib-plugin-asyncapi](https://github.com/dalelane/node-red-contrib-plugin-asyncapi)
 * [npm install node-red-contrib-kafka-manager](https://flows.nodered.org/node/node-red-contrib-kafka-manager)
 
 ## References
