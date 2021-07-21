@@ -1,6 +1,14 @@
 All the platform authentication is managed using the RedHat JBoss Keycloak. 
 
-## Keycloak Service
+
+
+## Keycloak Authentication Server
+
+This file stores the environment values .env
+This file stores the SSO value **config/keycloak/apicurio-realm.json**. The configuration is identify by a Keycloak realm to use for authentication.
+This file stores the SSO realm configuration values for microcks **config/keycloak/microcks-realm.json**
+
+APICURIO_KC_AUTH_URL
 
 ```yaml
 keycloak:
