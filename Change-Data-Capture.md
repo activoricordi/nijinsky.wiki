@@ -1,7 +1,7 @@
 
 ## Debezium
 
-Debezium is a distributed platform 
+Debezium is a distributed platform for Change Data Capture (CDC). Change Data Capture (CDC) is a technique used to track row-level changes in database tables in response to create, update and delete operations. Debezium tap into row-level changes in database tables and convert them into event streams. These event streams are then sent to a Event Broker. For instance, if we want to setup a change data capture system using PostgreSQL and Debezium, it will use the Debezium PostgrSQL connector. This connector stream database modifications from PostgreSQL to Event Broker topics (Kafka API). These topics could be found at Apache Kafka or Azure Event Hubs.
 
 [debezium example mysql](https://hub.docker.com/r/debezium/example-mysql)
 
