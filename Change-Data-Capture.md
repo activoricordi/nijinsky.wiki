@@ -20,6 +20,7 @@ mysql:
    - MYSQL_USER=mysqluser
    - MYSQL_PASSWORD=mysqlpw
 ```
+This solution is described at the following [Debezium Examples mySQL](https://github.com/debezium/debezium-examples/blob/master/tutorial/README.md#using-mysql).
 
 ### Debezium User Interface
 
