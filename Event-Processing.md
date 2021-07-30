@@ -7,6 +7,11 @@ The event processing allows to convert data (serialize and deserialize) or trans
 * Kafka connects Converters: Apache Kafka stores binary data
 * Kafka connects Transformations: There are Kafka Connect Rest API
 
+
+## NodeJS
+
+* [Experimenting with Kafka](https://github.com/drochgenius/experimenting-with-kafka)
+
 ## Low-code Development
 
 ### Node-Red
